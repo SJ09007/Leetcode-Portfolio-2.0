@@ -3,7 +3,6 @@ class Solution:
         n = len(items)
         freq = [0] * (n + 1)
         min_price = float('inf')
-
         for factor, price in items:
             freq[factor] += 1
             if price < min_price:
