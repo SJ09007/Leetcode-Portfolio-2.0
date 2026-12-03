@@ -1,4 +1,4 @@
-class CyclicDependencyException(Exception):
+class CyclicDependencyException(Exception): 
     "Raised when there is a cyclic dependecy in graph"
     pass
 
