@@ -23,6 +23,5 @@ class Solution:
                 nextNode = graph[curr].pop()
                 dfs(nextNode)
                 path.append((curr, nextNode))
-
         dfs(startNode)
         return path[::-1]
