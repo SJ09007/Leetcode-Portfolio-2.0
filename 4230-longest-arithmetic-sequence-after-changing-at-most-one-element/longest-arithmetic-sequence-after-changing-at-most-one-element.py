@@ -52,7 +52,7 @@ class Solution:
                 ans = max(ans, pre[i - 1][0] + 2)
 
             # Case 2: Prepend two elements to the right arithmetic subarray
-            if suf[i + 1][1] == diff:
+            if suf[i + 1][1] == diff: 
                 ans = max(ans, suf[i + 1][0] + 2)
 
             # Case 3: Connect the arithmetic subarrays on both sides
